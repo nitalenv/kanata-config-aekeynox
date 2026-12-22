@@ -30,7 +30,6 @@
 ;; If the key next to the left Shift is `Z`, your keyboard is ANSI.
 
 (include defsrc/iso.kbd)
-;; (include defsrc/ansi.kbd)
 
 
 ;;-----------------------------------------------------------------------------
@@ -39,9 +38,7 @@
 ;; Angle-mods can be enabled here, i.e. ZXCVB can be shifted to the left.
 ;; More details here: https://colemakmods.github.io/ergonomic-mods/angle.html
 
-;; (include defsrc/layout.kbd)                ;; standard finger assignment
 (include defsrc/layout_anglemod.kbd)       ;; ZXCVB are shifted to the left
-;; (include defsrc/layout_wide_anglemod.kbd)  ;; angle-mod + right hand shifted by one key
 
 
 ;;-----------------------------------------------------------------------------
@@ -112,7 +109,6 @@
 ;;  - by default, brings a Symbols layer
 ;;  - with the `altgr` variant, the right thumb key becomes AltGr/Option
 
-;; (include deflayer/symbols.kbd)        ;; programming symbols
 (include deflayer/symbols_altgr.kbd)  ;; AltGr/Option layer
 
 
@@ -130,7 +126,6 @@
 ;;-----------------------------------------------------------------------------
 ;; Triggered by Sym+Shift.
 
-;; (include deflayer/numpad.kbd)  ;; right-hand numpad, like on the default Navigation layer
 (include deflayer/numrow.kbd)  ;; numbers on the home row, Shift+numbers on the top row
 
 
@@ -139,7 +134,6 @@
 ;;-----------------------------------------------------------------------------
 ;; Triggered by a long press on the spacebar.
 
-;; (include deflayer/navigation.kbd)      ;; arrows on ESDF, NumPad under the right hand
 (include deflayer/navigation_vim.kbd)  ;; arrows on HJKL, advanced keys under the left hand
 
 
@@ -150,21 +144,4 @@
 
 (include deflayer/funmedia.kbd)
 
-<<<<<<< HEAD
-=======
-
-;;-----------------------------------------------------------------------------
-;; Aliases for `Symbols` and `Navigation` Layers
-;;-----------------------------------------------------------------------------
-;; Symbols and shortcuts in the Navigation layer depend on the keyboard layout.
-;; Pick your aliases accordingly.
-
-;; (include defalias/qwerty.kbd)
-;; (include defalias/qwertz.kbd)
-;; (include defalias/azerty.kbd)
-(include defalias/lafayette.kbd)
-;; (include defalias/ergol.kbd)
-;; (include defalias/bepo.kbd)
-
->>>>>>> a9a589e (feat: setup personal Arsenik flavour (ISO angle-mod / HRM / vim mode) (#2))
 ;; vim: set ft=lisp:
